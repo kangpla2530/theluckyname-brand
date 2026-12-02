@@ -431,6 +431,24 @@ footer .disclaim{flex-basis:100%;border-top:1px solid rgba(255,255,255,.1);paddi
 </style>
 <style>
 /* --- brand page additions --- */
+/* layout v2: proof first, shorter page */
+.hero .facts-top{margin:22px 0 0}
+.hero .facts-top + .promo-pill{margin-top:18px}
+.hero .sub{margin-top:20px}
+.hero-video{align-self:center}
+.hero-video .vplayer{box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.hero-video .vcap{color:rgba(255,255,255,.88);font-size:.98rem}
+.reviews{padding:64px 0}
+section.reviews > .wrap{display:block}
+.reviews h2{margin-bottom:24px}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+@media (max-width:980px){.quotes{grid-template-columns:1fr}}
+@media (max-width:640px){.reviews{padding:48px 0}.hero .facts-top .lead-fact b{font-size:1.15rem;white-space:nowrap}.hero .facts-top li{padding:0 8px}.hero .facts-top li:first-child{padding-left:0}}
+.problems{padding:64px 0}
+.problems .pg{color:var(--text)}
+.chart-row{display:flex;justify-content:center;margin-top:36px}
+.chart-row .chart-card{max-width:560px;width:100%}
+
 .plate .ph{margin:-30px -26px 22px;aspect-ratio:4/3;overflow:hidden;border-radius:5px 5px 0 0;background:#3B0663}
 .plate .ph img{width:100%;height:100%;object-fit:cover}
 .plate .concept{font-size:.93rem;color:rgba(255,255,255,.82);line-height:1.65;margin-bottom:6px}
@@ -488,26 +506,13 @@ footer .disclaim{flex-basis:100%;border-top:1px solid rgba(255,255,255,.1);paddi
     <div>
       <p class="hook-q">เปิดร้านใหม่ ปั้นแบรนด์ใหม่ แต่ยังคิดชื่อไม่ได้?</p>
       <h1 id="h1">รับตั้งชื่อร้าน<br>ชื่อแบรนด์มงคล<br><span class="nw">ตามดวงเจ้าของกิจการ</span><small>วิเคราะห์และออกแบบทุกชื่อโดย อ.ชัญ</small></h1>
-      <p class="sub">ชื่อที่ได้ไม่ได้ดูแค่ผลรวมเลข แต่ผูกดวงเจ้าของและหุ้นส่วนจริง แล้วออกแบบให้ไพเราะ ออกเสียงง่าย สื่อถึงสินค้าและกลุ่มลูกค้า พร้อมใช้ทั้งบนป้ายหน้าร้าน โซเชียล และแพ็กเกจจิ้ง</p>
-      <div class="hero-pg">
-        <h2 id="pg-h">คุณกำลังเจอกับปัญหาเหล่านี้ไหม?</h2>
-        <p class="lede">ชื่อร้านคือสิ่งแรกที่ลูกค้าเห็นและพูดต่อ ถ้าต้องเปลี่ยนทีหลัง ต้องทำป้าย โลโก้ เพจ และแพ็กเกจใหม่ทั้งหมด เลือกให้ใช่ตั้งแต่ก่อนเปิดร้านจึงคุ้มกว่า</p>
-      <table class="pg">
-        <thead><tr><th scope="col"></th><th scope="col">ปัญหาที่เจอ</th><th scope="col" class="gain">สิ่งที่จะได้</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">การใช้งาน</th>
-            <td data-h="ปัญหาที่เจอ">คิดชื่อเองหลายรอบ ชื่อที่ชอบดันซ้ำกับร้านอื่นหรือเพจที่มีอยู่แล้ว</td>
-            <td class="gain" data-h="สิ่งที่จะได้">ชื่อที่มีเอกลักษณ์ อ่านง่าย ออกเสียงง่าย ใช้ได้ทั้งป้าย โลโก้ และโซเชียล</td></tr>
-          <tr><th scope="row">ความรู้สึก</th>
-            <td data-h="ปัญหาที่เจอ">กังวลว่าชื่อร้านไม่ถูกกับดวงเจ้าของ หรือไม่ส่งเสริมการค้าขาย</td>
-            <td class="gain" data-h="สิ่งที่จะได้">มั่นใจตั้งแต่วันเปิดร้าน เพราะชื่อผ่านการวิเคราะห์ดวงเจ้าของกิจการและหุ้นส่วน</td></tr>
-          <tr><th scope="row">ภาพลักษณ์</th>
-            <td data-h="ปัญหาที่เจอ">ชื่อไม่สื่อว่าขายอะไร ไม่ตรงกับกลุ่มลูกค้าหรือสไตล์ร้านที่วางไว้</td>
-            <td class="gain" data-h="สิ่งที่จะได้">ชื่อที่สะท้อนตัวตนแบรนด์ ลูกค้าจำได้ และต่อยอดขยายสาขาหรือสินค้าใหม่ได้</td></tr>
-        </tbody>
-      </table>
-      </div>
+      <ul class="facts facts-top">
+        <li class="lead-fact"><b>3,000+ ธุรกิจ</b><span>ไว้วางใจให้ อ.ชัญ ตั้งชื่อ</span></li>
+        <li><b>15 ปี</b><span>ประสบการณ์ตั้งชื่อ</span></li>
+        <li><b>1,999.-</b><span>ราคาเริ่มต้น (+VAT)</span></li>
+      </ul>
       <a class="promo-pill" href="#promo" data-track="click_promo" data-loc="hero"><span>เฉพาะ 10 ออเดอร์แรก</span> รับของแถมสุดพิเศษ</a>
+      <p class="sub">ชื่อที่ได้ไม่ได้ดูแค่ผลรวมเลข แต่ผูกดวงเจ้าของและหุ้นส่วนจริง แล้วออกแบบให้ไพเราะ ออกเสียงง่าย สื่อถึงสินค้าและกลุ่มลูกค้า พร้อมใช้ทั้งบนป้ายหน้าร้าน โซเชียล และแพ็กเกจจิ้ง</p>
       <div class="ctas">
         <a class="btn btn-line" href="https://line.me/R/ti/p/@theluckyname" data-track="click_line" data-loc="hero">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.3 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8Zm-3.5 10.4H6.6a.5.5 0 0 1-.5-.5V9a.5.5 0 0 1 1 0v3.4h1.4a.5.5 0 0 1 0 1Zm2-.5a.5.5 0 0 1-1 0V9a.5.5 0 0 1 1 0Zm4.6 0a.5.5 0 0 1-.9.3l-2-2.7v2.4a.5.5 0 0 1-1 0V9a.5.5 0 0 1 .9-.3l2 2.7V9a.5.5 0 0 1 1 0Zm3.1-2.4a.5.5 0 0 1 0 1h-1.4v.9h1.4a.5.5 0 0 1 0 1h-1.9a.5.5 0 0 1-.5-.5V9a.5.5 0 0 1 .5-.5h1.9a.5.5 0 0 1 0 1h-1.4v.9Z"/></svg>
@@ -515,28 +520,30 @@ footer .disclaim{flex-basis:100%;border-top:1px solid rgba(255,255,255,.1);paddi
         </a>
         <a class="btn btn-ghost" href="tel:0993541542" data-track="click_call" data-loc="hero">โทร 099-354-1542</a>
       </div>
-      <ul class="facts">
-        <li class="lead-fact"><b>3,000+ ธุรกิจ</b><span>ไว้วางใจให้ อ.ชัญ ตั้งชื่อ</span></li>
-        <li><b>15 ปี</b><span>ประสบการณ์ตั้งชื่อ</span></li>
-        <li><b>1,999.-</b><span>ราคาเริ่มต้น (+VAT)</span></li>
-      </ul>
     </div>
 
-    <div class="chart-card" id="tool">
-      <h3>ผูกดวงเจ้าของกิจการตามหลักโหราศาสตร์ไทย</h3>
-      <p class="hint">อ.ชัญ ดูพื้นดวงของเจ้าของร้านและหุ้นส่วน เพื่อเลือกอักษรที่ส่งเสริมการค้าขาย</p>
-      <div class="people" role="group" aria-label="เลือกดูดวงตัวอย่าง">
-        <button type="button" data-i="0" aria-pressed="true">เจ้าของร้าน</button>
-        <button type="button" data-i="1" aria-pressed="false">หุ้นส่วนคนที่ 1</button>
-        <button type="button" data-i="2" aria-pressed="false">หุ้นส่วนคนที่ 2</button>
-      </div>
-      <div class="chart-wrap">
-        <svg id="chart" viewBox="0 0 440 440" role="img" aria-label="ดวงราศีจักรตัวอย่าง"></svg>
-      </div>
-      <p class="legend"><span><b>ล</b> ลัคนา</span><span><b>๑</b> อาทิตย์</span><span><b>๒</b> จันทร์</span><span><b>๓</b> อังคาร</span><span><b>๔</b> พุธ</span><span><b>๕</b> พฤหัสบดี</span><span><b>๖</b> ศุกร์</span><span><b>๗</b> เสาร์</span><span><b>๘</b> ราหู</span><span><b>๐</b> มฤตยู</span><span><b class="glow">๕</b> ดาวตำแหน่งเด่น</span></p>
-      <div id="chart-out" aria-live="polite"></div>
-      <a class="btn btn-line chart-cta" id="c-send" href="https://line.me/R/ti/p/@theluckyname" data-track="chart_send_line" data-loc="hero-chart">ปรึกษาตั้งชื่อแบรนด์กับ อ.ชัญ</a>
-      <p class="chart-note">ดวงในภาพเป็นตัวอย่าง (ข้อมูลสมมติ) ชื่อร้านจริงต้องวิเคราะห์ครบ 3 ศาสตร์ร่วมกับดวงเจ้าของและหุ้นส่วนทุกคน</p>
+    <div class="hero-video">
+      <video class="vplayer" id="video" controls playsinline preload="metadata" width="1280" height="720" poster="img/rv-tomo-poster.jpg" aria-label="วิดีโอรีวิวจากคุณนาตาลี เจ้าของร้าน SUSHI TOMO ประเทศเยอรมัน">
+        <source src="video/review.mp4" type="video/mp4">
+      </video>
+      <p class="vcap">รีวิวสุดปังจากคุณนาตาลี เจ้าของธุรกิจร้านอาหาร ประเทศเยอรมัน ลูกค้าประจำที่ใช้บริการมากกว่า 6 แบรนด์ดังในต่างประเทศ!</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. TESTIMONIAL: QUOTES -->
+<section class="reviews" aria-labelledby="rv-h">
+  <div class="wrap">
+    <h2 id="rv-h">ประสบการณ์ลูกค้าหลังรับบริการ</h2>
+    <div class="quotes">
+      <figure class="quote real" style="margin:0">
+        <blockquote style="margin:0"><p>ตั้งแต่ได้มาให้ อ.ชัญ ช่วยออกแบบชื่อแบรนด์ Sushi Tomo ธุรกิจก็เติบโตและปังขึ้นมากค่ะ! เมื่อเทียบกับ 2 ปีที่แล้ว ตอนนี้ยอดขายสูงถึง 6 ล้านบาทต่อเดือนเลยค่ะ ประทับใจมากจนกลับมาใช้บริการกับ อ.ชัญ อย่างต่อเนื่อง ตอนนี้รวมแล้วกว่า 6 แบรนด์เลยค่ะ</p></blockquote>
+        <figcaption class="person"><img loading="lazy" src="img/rv-natalie-avatar.jpg" alt="คุณนาตาลี เจ้าของแบรนด์ Sushi Tomo"><div><b>คุณนาตาลี</b><span>เจ้าของแบรนด์ Sushi Tomo · ใช้บริการออกแบบชื่อและโลโก้ฮวงจุ้ยมากกว่า 6 แบรนด์</span></div></figcaption>
+      </figure>
+      <figure class="quote real" style="margin:0">
+        <blockquote style="margin:0"><p>ชอบชื่อแนว ๆ มิว แอนด์ มูน (Miu &amp; Moon) ซึ่งเป็นชื่อที่สองมากเลยค่ะ 💖 รู้สึกว่าชื่อนี้ฟังดูไพเราะ น่ารัก ทันสมัย มีความเป็นอินเตอร์ และจดจำง่าย เป็นสไตล์ที่ตรงกับความชอบเลยค่ะ อยากได้ชื่อแนวนี้เป็นหลักค่ะ</p></blockquote>
+        <figcaption class="person"><img loading="lazy" src="img/rv-miumoon-avatar.jpg" alt="คุณพั้นซ์ เจ้าของแบรนด์ Miu&amp;Moon"><div><b>คุณพั้นซ์</b><span>เจ้าของแบรนด์เครื่องสำอาง มิว แอนด์ มูน (Miu&amp;Moon)</span></div></figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -606,29 +613,6 @@ footer .disclaim{flex-basis:100%;border-top:1px solid rgba(255,255,255,.1);paddi
   </div>
 </section>
 
-<!-- 4. TESTIMONIAL -->
-<section class="reviews" style="padding-top:0" aria-labelledby="rv-h">
-  <div class="wrap">
-    <div>
-      <h2 id="rv-h" style="margin-bottom:22px">ประสบการณ์ลูกค้าหลังรับบริการ</h2>
-      <video class="vplayer" id="video" controls playsinline preload="metadata" width="1280" height="720" poster="img/rv-tomo-poster.jpg" aria-label="วิดีโอรีวิวจากคุณนาตาลี เจ้าของร้าน SUSHI TOMO ประเทศเยอรมัน">
-        <source src="video/review.mp4" type="video/mp4">
-      </video>
-      <p class="vcap">รีวิวสุดปังจากคุณนาตาลี เจ้าของธุรกิจร้านอาหาร ประเทศเยอรมัน ลูกค้าประจำที่ใช้บริการมากกว่า 6 แบรนด์ดังในต่างประเทศ!</p>
-    </div>
-    <div>
-      <figure class="quote real" style="margin:0">
-        <blockquote style="margin:0"><p>ตั้งแต่ได้มาให้ อ.ชัญ ช่วยออกแบบชื่อแบรนด์ Sushi Tomo ธุรกิจก็เติบโตและปังขึ้นมากค่ะ! เมื่อเทียบกับ 2 ปีที่แล้ว ตอนนี้ยอดขายสูงถึง 6 ล้านบาทต่อเดือนเลยค่ะ ประทับใจมากจนกลับมาใช้บริการกับ อ.ชัญ อย่างต่อเนื่อง ตอนนี้รวมแล้วกว่า 6 แบรนด์เลยค่ะ</p></blockquote>
-        <figcaption class="person"><img loading="lazy" src="img/rv-natalie-avatar.jpg" alt="คุณนาตาลี เจ้าของแบรนด์ Sushi Tomo"><div><b>คุณนาตาลี</b><span>เจ้าของแบรนด์ Sushi Tomo · ใช้บริการออกแบบชื่อและโลโก้ฮวงจุ้ยมากกว่า 6 แบรนด์</span></div></figcaption>
-      </figure>
-      <figure class="quote real" style="margin:14px 0 0">
-        <blockquote style="margin:0"><p>ชอบชื่อแนว ๆ มิว แอนด์ มูน (Miu &amp; Moon) ซึ่งเป็นชื่อที่สองมากเลยค่ะ 💖 รู้สึกว่าชื่อนี้ฟังดูไพเราะ น่ารัก ทันสมัย มีความเป็นอินเตอร์ และจดจำง่าย เป็นสไตล์ที่ตรงกับความชอบเลยค่ะ อยากได้ชื่อแนวนี้เป็นหลักค่ะ</p></blockquote>
-        <figcaption class="person"><img loading="lazy" src="img/rv-miumoon-avatar.jpg" alt="คุณพั้นซ์ เจ้าของแบรนด์ Miu&amp;Moon"><div><b>คุณพั้นซ์</b><span>เจ้าของแบรนด์เครื่องสำอาง มิว แอนด์ มูน (Miu&amp;Moon)</span></div></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
 <!-- 5. PROMOTION + CARE -->
 <section class="promo-sec" aria-label="โปรโมชั่น 10 ออเดอร์แรก">
   <div class="wrap">
@@ -652,6 +636,29 @@ footer .disclaim{flex-basis:100%;border-top:1px solid rgba(255,255,255,.1);paddi
         </ul>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- PROBLEMS -->
+<section class="problems" aria-labelledby="pg-h">
+  <div class="wrap">
+      <div class="sec-head">        <h2 id="pg-h">คุณกำลังเจอกับปัญหาเหล่านี้ไหม?</h2>
+        <p class="lede">ชื่อร้านคือสิ่งแรกที่ลูกค้าเห็นและพูดต่อ ถ้าต้องเปลี่ยนทีหลัง ต้องทำป้าย โลโก้ เพจ และแพ็กเกจใหม่ทั้งหมด เลือกให้ใช่ตั้งแต่ก่อนเปิดร้านจึงคุ้มกว่า</p>
+      </div>
+      <table class="pg">
+        <thead><tr><th scope="col"></th><th scope="col">ปัญหาที่เจอ</th><th scope="col" class="gain">สิ่งที่จะได้</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">การใช้งาน</th>
+            <td data-h="ปัญหาที่เจอ">คิดชื่อเองหลายรอบ ชื่อที่ชอบดันซ้ำกับร้านอื่นหรือเพจที่มีอยู่แล้ว</td>
+            <td class="gain" data-h="สิ่งที่จะได้">ชื่อที่มีเอกลักษณ์ อ่านง่าย ออกเสียงง่าย ใช้ได้ทั้งป้าย โลโก้ และโซเชียล</td></tr>
+          <tr><th scope="row">ความรู้สึก</th>
+            <td data-h="ปัญหาที่เจอ">กังวลว่าชื่อร้านไม่ถูกกับดวงเจ้าของ หรือไม่ส่งเสริมการค้าขาย</td>
+            <td class="gain" data-h="สิ่งที่จะได้">มั่นใจตั้งแต่วันเปิดร้าน เพราะชื่อผ่านการวิเคราะห์ดวงเจ้าของกิจการและหุ้นส่วน</td></tr>
+          <tr><th scope="row">ภาพลักษณ์</th>
+            <td data-h="ปัญหาที่เจอ">ชื่อไม่สื่อว่าขายอะไร ไม่ตรงกับกลุ่มลูกค้าหรือสไตล์ร้านที่วางไว้</td>
+            <td class="gain" data-h="สิ่งที่จะได้">ชื่อที่สะท้อนตัวตนแบรนด์ ลูกค้าจำได้ และต่อยอดขยายสาขาหรือสินค้าใหม่ได้</td></tr>
+        </tbody>
+      </table>
   </div>
 </section>
 
@@ -699,6 +706,24 @@ footer .disclaim{flex-basis:100%;border-top:1px solid rgba(255,255,255,.1);paddi
       </ol>
       <div class="sf-arrow" aria-hidden="true"></div>
       <div class="sf-end"><span class="sf-ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5l3.2 6.6 7.2 1-5.2 5.1 1.2 7.2L16 21.5 9.6 24.9l1.2-7.2L5.6 12.6l7.2-1z"/></svg></span><b>ชื่อร้าน / แบรนด์มงคล</b><span>ที่ส่งเสริมดวงเจ้าของกิจการ</span></div>
+    </div>
+    <div class="chart-row">
+    <div class="chart-card" id="tool">
+      <h3>ผูกดวงเจ้าของกิจการตามหลักโหราศาสตร์ไทย</h3>
+      <p class="hint">อ.ชัญ ดูพื้นดวงของเจ้าของร้านและหุ้นส่วน เพื่อเลือกอักษรที่ส่งเสริมการค้าขาย</p>
+      <div class="people" role="group" aria-label="เลือกดูดวงตัวอย่าง">
+        <button type="button" data-i="0" aria-pressed="true">เจ้าของร้าน</button>
+        <button type="button" data-i="1" aria-pressed="false">หุ้นส่วนคนที่ 1</button>
+        <button type="button" data-i="2" aria-pressed="false">หุ้นส่วนคนที่ 2</button>
+      </div>
+      <div class="chart-wrap">
+        <svg id="chart" viewBox="0 0 440 440" role="img" aria-label="ดวงราศีจักรตัวอย่าง"></svg>
+      </div>
+      <p class="legend"><span><b>ล</b> ลัคนา</span><span><b>๑</b> อาทิตย์</span><span><b>๒</b> จันทร์</span><span><b>๓</b> อังคาร</span><span><b>๔</b> พุธ</span><span><b>๕</b> พฤหัสบดี</span><span><b>๖</b> ศุกร์</span><span><b>๗</b> เสาร์</span><span><b>๘</b> ราหู</span><span><b>๐</b> มฤตยู</span><span><b class="glow">๕</b> ดาวตำแหน่งเด่น</span></p>
+      <div id="chart-out" aria-live="polite"></div>
+      <a class="btn btn-line chart-cta" id="c-send" href="https://line.me/R/ti/p/@theluckyname" data-track="chart_send_line" data-loc="hero-chart">ปรึกษาตั้งชื่อแบรนด์กับ อ.ชัญ</a>
+      <p class="chart-note">ดวงในภาพเป็นตัวอย่าง (ข้อมูลสมมติ) ชื่อร้านจริงต้องวิเคราะห์ครบ 3 ศาสตร์ร่วมกับดวงเจ้าของและหุ้นส่วนทุกคน</p>
+    </div>
     </div>
   </div>
 </section>
