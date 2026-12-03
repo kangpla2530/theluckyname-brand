@@ -198,6 +198,15 @@ section{padding:88px 0}
 .strip figure{margin:0;scroll-snap-align:start}
 .strip img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;border-radius:12px;background:#5B0C95}
 .strip figcaption{margin-top:10px;font-size:.95rem;font-weight:500;line-height:1.45;color:#fff;text-align:center}
+/* portfolio posters (above the portfolio heading) */
+.posters-wrap{position:relative;margin:0 0 56px}
+.posters{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px) / 3);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 0}
+.posters::-webkit-scrollbar{display:none}
+.posters a{display:block;scroll-snap-align:start;border-radius:12px;overflow:hidden;border:1px solid rgba(239,195,92,.5);background:#fff}
+.posters img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.posters-wrap .snav{top:50%}
+@media (max-width:980px){.posters{grid-auto-columns:calc((100% - 20px) / 2)}}
+@media (max-width:640px){.posters{grid-auto-columns:86%;gap:14px}.posters-wrap{margin-bottom:40px}}
 
 /* reviews */
 .reviews .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
@@ -551,6 +560,17 @@ section.reviews > .wrap{display:block}
 <!-- 2. PORTFOLIO: BRAND NAMES -->
 <section class="work" aria-labelledby="work-h">
   <div class="wrap">
+    <div class="posters-wrap">
+      <button type="button" class="snav prev" id="poster-prev" aria-label="เลื่อนดูภาพผลงานก่อนหน้า" data-track="poster_nav" data-loc="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="posters" tabindex="0" aria-label="ภาพผลงานตั้งชื่อร้านมงคลและโลโก้ฮวงจุ้ย เลื่อนดูได้">
+        <a href="pf-satekfairang.webp" target="_blank" rel="noopener" data-track="poster_open" data-loc="satekfairang"><img loading="lazy" width="1080" height="1350" src="pf-satekfairang.webp" alt="ผลงานตั้งชื่อร้านมงคลและโลโก้ฮวงจุ้ย ร้านเสต็กไฟแรง (SATEKFAIRANG) ธุรกิจร้านสเต็ก ผลรวมเลขศาสตร์ 46"></a>
+        <a href="pf-wellvista.webp" target="_blank" rel="noopener" data-track="poster_open" data-loc="wellvista"><img loading="lazy" width="1080" height="1350" src="pf-wellvista.webp" alt="ผลงานตั้งชื่อร้านมงคลและโลโก้ฮวงจุ้ย คลินิกสายตาเวลล์ วิสต้า (WELL VISTA BY OPTOMETRIST) ธุรกิจร้านแว่นตา ผลรวมเลขศาสตร์ 59"></a>
+        <a href="pf-wellory.webp" target="_blank" rel="noopener" data-track="poster_open" data-loc="wellory"><img loading="lazy" width="1080" height="1350" src="pf-wellory.webp" alt="ผลงานตั้งชื่อร้านมงคลและโลโก้ฮวงจุ้ย เวลลอรี่ (WELLORY) ธุรกิจร้านอาหารและเครื่องดื่มสุขภาพ ดูดวงตามหลักโป๊ยหยี่สี่เถี่ยว"></a>
+        <a href="pf-daylixcut.jpg" target="_blank" rel="noopener" data-track="poster_open" data-loc="daylixcut"><img loading="lazy" width="1080" height="1350" src="pf-daylixcut.jpg" alt="ผลงานตั้งชื่อร้านมงคลและโลโก้ฮวงจุ้ย เดย์ลิกซ์คัต (DAYLIX CUT) ธุรกิจร้านตัดผมผู้ชาย ผลรวมเลขศาสตร์ 56"></a>
+        <a href="pf-pangya.webp" target="_blank" rel="noopener" data-track="poster_open" data-loc="pangya"><img loading="lazy" width="1080" height="1350" src="pf-pangya.webp" alt="ผลงานตั้งชื่อร้านมงคลและโลโก้ฮวงจุ้ย ปางยา ฟาร์มาซี (PANGYA PHARMACY) ธุรกิจร้านยา ผลรวมเลขศาสตร์ 56"></a>
+      </div>
+      <button type="button" class="snav next" id="poster-next" aria-label="เลื่อนดูภาพผลงานถัดไป" data-track="poster_nav" data-loc="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
     <div class="sec-head">
       <h2 id="work-h">ชื่อร้านและแบรนด์ที่ อ.ชัญ ออกแบบให้ธุรกิจจริง</h2>
       <p class="lede">ทุกชื่อมีแนวคิดเบื้องหลัง ทั้งความหมาย กลุ่มลูกค้า และผลรวมเลขศาสตร์</p>
@@ -926,6 +946,24 @@ document.querySelectorAll('.faq details').forEach(function(d){
   strip.addEventListener('scroll', sync, {passive:true});
   window.addEventListener('resize', build);
   build();
+})();
+
+/* ---------- portfolio posters: arrows ---------- */
+(function(){
+  var box = document.querySelector('.work .posters');
+  if (!box) return;
+  var prev = document.getElementById('poster-prev'), next = document.getElementById('poster-next');
+  function step(d){ box.scrollBy({left: d * box.clientWidth, behavior: 'smooth'}); }
+  if (prev) prev.addEventListener('click', function(){ step(-1); });
+  if (next) next.addEventListener('click', function(){ step(1); });
+  function arrows(){
+    var max = box.scrollWidth - box.clientWidth;
+    if (prev) prev.disabled = box.scrollLeft <= 4;
+    if (next) next.disabled = box.scrollLeft >= max - 4;
+  }
+  box.addEventListener('scroll', arrows, {passive:true});
+  window.addEventListener('resize', arrows);
+  arrows();
 })();
 
 /* ---------- LINE deep links with prefilled message ---------- */
